@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the EcomReality pricing database."
+type: dataset
+title: "EcomReality Platform Pricing & Fees Dataset"
+authors:
+  - name: "EcomReality"
+version: "2026-12-09"
+date-released: 2026-12-09
+url: "https://ecomreality.com/platform-database/"
+repository-code: "https://github.com/ecomreality/platform-pricing-database"
